@@ -1,0 +1,50 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "trackName": {
+        "type": "string",
+        "title": "App Name",
+        "description": "Name of the app"
+      },
+      "sellerName": {
+        "type": "string",
+        "title": "Developer",
+        "description": "Name of the developer"
+      },
+      "price": {
+        "type": "number",
+        "title": "Price",
+        "description": "App price"
+      },
+      "averageUserRating": {
+        "type": "number",
+        "title": "Rating",
+        "description": "Average user rating"
+      },
+      "userRatingCount": {
+        "type": "number",
+        "title": "Review Count",
+        "description": "Number of ratings"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "trackName",
+          "sellerName",
+          "price",
+          "averageUserRating",
+          "userRatingCount"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

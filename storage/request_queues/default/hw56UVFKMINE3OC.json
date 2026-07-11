@@ -1,0 +1,9 @@
+{
+	"id": "hw56UVFKMINE3OC",
+	"json": "{\"id\":\"hw56UVFKMINE3OC\",\"url\":\"https://itunes.apple.com/search?term=games&entity=software&limit=100\",\"uniqueKey\":\"https://itunes.apple.com/search?entity=software&limit=100&term=games\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"__crawlee\":{\"state\":3}},\"handledAt\":\"2026-07-10T10:54:03.222Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://itunes.apple.com/search?entity=software&limit=100&term=games",
+	"url": "https://itunes.apple.com/search?term=games&entity=software&limit=100"
+}
